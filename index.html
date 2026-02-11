@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="style.css">
+  <title>NO-CODE LAB — Живий практикум від NEURALOGY</title>
+  <meta name="description" content="Як за допомогою AI створити власну IT-платформу або додаток з повного 0 без коду та вийти на дохід від 3000$ на місяць">
+  <meta property="og:title" content="NO-CODE LAB — Живий практикум від NEURALOGY">
+  <meta property="og:description" content="Як за допомогою AI створити власну IT-платформу або додаток з повного 0 без коду та вийти на дохід від 3000$ на місяць">
+  <meta property="og:type" content="website">
+
+  <!-- === ANALYTICS PLACEHOLDERS === -->
+  <!-- Facebook Pixel (replace YOUR_FB_PIXEL_ID in script.js CONFIG) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+  </script>
+  <!-- Google Analytics GA4 (replace YOUR_GA4_ID in script.js CONFIG) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+  </script>
+  <!-- Microsoft Clarity (replace YOUR_CLARITY_ID in script.js CONFIG) -->
+  <script>
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script","PLACEHOLDER_CLARITY");
+  </script>
+</head>
+
+<body>
+  <!-- ============ HEADER ============ -->
+  <div class="header wow animate__fadeIn">
+    <div class="container header__inner">
+      <div class="header__links">
+        <a class="header__link" href="#for-who">Для кого</a>
+        <a class="header__link" href="#results">Результати</a>
+        <a class="header__link" href="#road-map">Програма</a>
+      </div>
+      <div class="header__logo">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 32 L16 8 L24 24 L32 8" stroke="url(#logoGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <circle cx="8" cy="32" r="4" fill="#4ADE80"/>
+          <circle cx="16" cy="8" r="4" fill="#F87171"/>
+          <circle cx="24" cy="24" r="3" fill="#7C5CFC"/>
+          <circle cx="32" cy="8" r="4" fill="#7C5CFC"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="8" y1="32" x2="32" y2="8">
+              <stop offset="0%" stop-color="#4ADE80"/>
+              <stop offset="50%" stop-color="#7C5CFC"/>
+              <stop offset="100%" stop-color="#F87171"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="header__logo-text">NEURALOGY</span>
+      </div>
+      <div class="header__links">
+        <a class="header__link" href="#tariff">Тарифи</a>
+        <a class="header__link header__link--purple" href="#register">Записатися</a>
+      </div>
+      <div class="header__date">
+        <span class="tab tab--purple">16 лютого о 19:00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="home" id="home">
+    <div class="home__glow"></div>
+    <div class="container">
+      <div class="home__wrapper">
+        <h1 class="home__title wow animate__fadeIn" data-wow-delay="0.1s">
+          <span class="home__title-italic">No-Code</span> Lab
+        </h1>
+        <div class="home__tabs-wrapper">
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">AI-платформи</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.15s">Додатки</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.2s">Без коду</div>
+        </div>
+        <div class="home__text-wrapper wow animate__fadeIn" data-wow-delay="0.2s">
+          <h4 class="home__subtitle">Як за допомогою AI створити власну IT-платформу або додаток з повного 0 без коду та вийти на дохід <span class="highlight">від 3000$ на місяць</span></h4>
+          <p class="home__text">Починаючи з ідеї — закінчуючи готовим IT-продуктом</p>
+        </div>
+        <div class="home__tabs-wrapper home__tabs-wrapper--second">
+          <div class="tab tab--purple wow animate__fadeIn" data-wow-delay="0.25s">Живий практикум</div>
+          <div class="tab tab--purple wow animate__fadeIn" data-wow-delay="0.3s">Безкоштовно</div>
+        </div>
+        <div class="home__buttons-wrapper">
+          <a href="#register" class="button wow animate__fadeIn" data-wow-delay="0.35s">ЗАРЕЄСТРУВАТИСЬ НА ЕФІР</a>
+          <a href="#results" class="button button--gradient wow animate__fadeIn" data-wow-delay="0.4s">ПРОГРАМА ПРАКТИКУМУ</a>
+        </div>
+
+        <!-- Requirements Grid -->
+        <div class="home__required-wrapper">
+          <div class="home__required-item wow animate__fadeIn" data-wow-delay="0.2s">
+            <svg class="home__required-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5" stroke="#7C5CFC" stroke-width="2"/><path d="M6 28c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/></svg>
+            <div class="home__required-info">
+              <p class="home__required-label">Рівень</p>
+              <p class="home__required-value">З повного нуля</p>
+            </div>
+          </div>
+          <div class="home__required-item wow animate__fadeIn" data-wow-delay="0.25s">
+            <svg class="home__required-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="6" y="8" width="20" height="14" rx="2" stroke="#7C5CFC" stroke-width="2"/><path d="M10 26h12" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/></svg>
+            <div class="home__required-info">
+              <p class="home__required-label">Формат</p>
+              <p class="home__required-value">Онлайн ефір</p>
+            </div>
+          </div>
+          <div class="home__required-item wow animate__fadeIn" data-wow-delay="0.3s">
+            <svg class="home__required-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="#7C5CFC" stroke-width="2"/><path d="M16 10v6l4 4" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="home__required-info">
+              <p class="home__required-label">Тривалість</p>
+              <p class="home__required-value">2 години</p>
+            </div>
+          </div>
+          <div class="home__required-item wow animate__fadeIn" data-wow-delay="0.35s">
+            <svg class="home__required-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="5" y="6" width="22" height="20" rx="2" stroke="#7C5CFC" stroke-width="2"/><path d="M5 12h22M11 6V3M21 6V3" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/></svg>
+            <div class="home__required-info">
+              <p class="home__required-label">Дата</p>
+              <p class="home__required-value">16 лютого о 19:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preview Section -->
+      <div class="home__preview-wrapper">
+        <div class="home__preview-heading">
+          <div class="home__preview-tabs">
+            <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">No-code з 0</div>
+            <div class="tab wow animate__fadeIn" data-wow-delay="0.15s">Практика</div>
+            <div class="tab wow animate__fadeIn" data-wow-delay="0.2s">Готові кейси</div>
+          </div>
+          <div class="home__preview-content-wrapper wow animate__fadeIn" data-wow-delay="0.25s">
+            <h2 class="section-title home__preview-title">Що ти побачиш на практикумі</h2>
+            <p class="home__preview-subtitle">Реальні приклади IT-рішень, створених без жодного рядка коду за допомогою AI</p>
+          </div>
+        </div>
+        <div class="home__preview-grid wow animate__fadeIn" data-wow-delay="0.3s">
+          <div class="home__preview-card">
+            <div class="home__preview-placeholder">
+              <!-- Replace with: <img src="preview-1.webp" alt=""> -->
+              <span>Preview 1</span>
+            </div>
+          </div>
+          <div class="home__preview-card">
+            <div class="home__preview-placeholder">
+              <span>Preview 2</span>
+            </div>
+          </div>
+          <div class="home__preview-card">
+            <div class="home__preview-placeholder">
+              <span>Preview 3</span>
+            </div>
+          </div>
+          <div class="home__preview-card">
+            <div class="home__preview-placeholder">
+              <span>Preview 4</span>
+            </div>
+          </div>
+          <div class="home__preview-card">
+            <div class="home__preview-placeholder">
+              <span>Preview 5</span>
+            </div>
+          </div>
+          <div class="home__preview-card">
+            <div class="home__preview-placeholder">
+              <span>Preview 6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BONUS ============ -->
+  <section class="bonus">
+    <div class="container">
+      <div class="bonus__card wow animate__fadeIn" data-wow-delay="0.1s">
+        <div class="bonus__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="#7C5CFC" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <p class="bonus__text">
+          Реєструйся та отримай додатковий бонус: <strong>«Список з 10 задач, які ви зможете робити з AI після ефіру і за які вже платять гроші»</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOR WHOM ============ -->
+  <section id="for-who" class="for-who">
+    <div class="container">
+      <div class="for-who__title-wrapper">
+        <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">Цільова аудиторія</div>
+        <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.2s">
+          Живий практикум,<br>для тебе, якщо ти:
+        </h2>
+        <h5 class="for-who__subtitle section-subtitle wow animate__fadeIn" data-wow-delay="0.3s">
+          Якщо ти впізнаєш себе хоча б в одному пункті — цей ефір точно для тебе
+        </h5>
+      </div>
+      <div class="for-who__wrapper">
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/1</p>
+            <h6 class="for-who__item-title">Хочеш стати IT-фахівцем з 0 без знань коду</h6>
+          </div>
+          <p class="for-who__item-text">
+            Та плануєш працювати на себе, заробляти онлайн і мати замовлення з усього світу
+          </p>
+        </div>
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/2</p>
+            <h6 class="for-who__item-title">Бажаєш працевлаштуватись у IT-компанію</h6>
+          </div>
+          <p class="for-who__item-text">
+            Та стабільно заробляти у новій для себе професії
+          </p>
+        </div>
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/3</p>
+            <h6 class="for-who__item-title">Давно мрієш реалізовувати свої ідеї і проекти</h6>
+          </div>
+          <p class="for-who__item-text">
+            Проте не маєш навичок та розумінь, як під ключ створити IT-рішення
+          </p>
+        </div>
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/4</p>
+            <h6 class="for-who__item-title">Ти підприємець та розвиваєш власний бізнес</h6>
+          </div>
+          <p class="for-who__item-text">
+            Та бажаєш економити час та гроші на створенні свого IT-продукту
+          </p>
+        </div>
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/5</p>
+            <h6 class="for-who__item-title">SMM-менеджери та маркетологи</h6>
+          </div>
+          <p class="for-who__item-text">
+            Які хочуть масштабувати свої навички та пропонувати клієнтам більше послуг
+          </p>
+        </div>
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/6</p>
+            <h6 class="for-who__item-title">Фрілансери та креативники</h6>
+          </div>
+          <p class="for-who__item-text">
+            Які шукають нові способи заробітку та хочуть додати AI-навички до свого арсеналу
+          </p>
+        </div>
+        <div class="for-who__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="for-who__item-heading">
+            <p class="for-who__heading-text">/7</p>
+            <h6 class="for-who__item-title">Студенти та випускники</h6>
+          </div>
+          <p class="for-who__item-text">
+            Які хочуть отримати затребувану спеціальність та швидко вийти на ринок праці
+          </p>
+        </div>
+        <div class="for-who__item for-who__item--last wow animate__fadeIn" data-wow-delay="0.2s">
+          <a href="#register" class="button button--white">ЗАРЕЄСТРУВАТИСЬ НА ЕФІР</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="results" class="results">
+    <div class="container">
+      <div class="results__heading">
+        <div class="results__heading-tabs">
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">Практичні навички</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.14s">AI-інструменти</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.18s">Заробіток</div>
+        </div>
+        <div class="results__content">
+          <div class="results__heading-wrapper">
+            <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.2s">
+              Результати після<br>живого практикуму
+            </h2>
+            <h5 class="section-subtitle wow animate__fadeIn" data-wow-delay="0.3s">
+              Не просто «знання про AI», а реальні інструменти та план дій
+            </h5>
+          </div>
+          <div class="results__wrapper">
+            <div class="results__item wow animate__fadeIn" data-wow-delay="0.2s">
+              <div class="results__item-heading">
+                <p class="results__heading-text">/1</p>
+                <h6 class="results__item-title">Шлях у IT від $3000+ на місяць</h6>
+              </div>
+              <p class="results__item-text">
+                Дізнаєшся як почати шлях у IT та заробляти на замовленнях від $3000+ на місяць без навичок програмування
+              </p>
+            </div>
+            <div class="results__item wow animate__fadeIn" data-wow-delay="0.1s">
+              <div class="results__item-heading">
+                <p class="results__heading-text">/2</p>
+                <h6 class="results__item-title">Онлайн-практика створення IT-рішень</h6>
+              </div>
+              <p class="results__item-text">
+                Наживо побачиш, як створити свої перші ІТ-рішення та зможеш це повторити
+              </p>
+            </div>
+            <div class="results__item wow animate__fadeIn" data-wow-delay="0.2s">
+              <div class="results__item-heading">
+                <p class="results__heading-text">/3</p>
+                <h6 class="results__item-title">AI-інструменти для IT-рішень</h6>
+              </div>
+              <p class="results__item-text">
+                Дізнаєшся які AI-інструменти потрібні та які кращі, щоб створювати IT-рішення без коду
+              </p>
+            </div>
+            <div class="results__item wow animate__fadeIn" data-wow-delay="0.1s">
+              <div class="results__item-heading">
+                <p class="results__heading-text">/4</p>
+                <h6 class="results__item-title">Клієнти та замовлення</h6>
+              </div>
+              <p class="results__item-text">
+                Побачиш практичні інструменти щоб знайти перших клієнтів та замовлення
+              </p>
+            </div>
+            <div class="results__item wow animate__fadeIn" data-wow-delay="0.2s">
+              <div class="results__item-heading">
+                <p class="results__heading-text">/5</p>
+                <h6 class="results__item-title">Від ідеї до реалізації</h6>
+              </div>
+              <p class="results__item-text">
+                Дізнаєшся як під ключ від А до Я реалізувати власну ідею та проект завдяки AI-технологіям без коду
+              </p>
+            </div>
+            <div class="results__item wow animate__fadeIn" data-wow-delay="0.1s">
+              <div class="results__item-heading">
+                <p class="results__heading-text">/6</p>
+                <h6 class="results__item-title">Стратегія монетизації</h6>
+              </div>
+              <p class="results__item-text">
+                Отримаєш чітку стратегію монетизації та план дій для запуску свого IT-продукту
+              </p>
+            </div>
+          </div>
+          <a href="#register" class="button results__button wow animate__fadeIn" data-wow-delay="0.3s">
+            ЗАРЕЄСТРУВАТИСЬ НА ЕФІР
+          </a>
+        </div>
+      </div>
+
+      <!-- Comparison Table -->
+      <div class="results__table-wrapper wow animate__fadeIn" data-wow-delay="0.2s">
+        <h3 class="results__table-title">Ти прокачаєш свої навички за допомогою AI</h3>
+        <div class="results__table-scroll">
+          <div class="results__table-header">
+            <div class="results__table-col results__table-col--label"></div>
+            <div class="results__table-col results__table-col--before">
+              <div class="results__table-percent results__table-percent--before">25%</div>
+              <span>Без AI</span>
+            </div>
+            <div class="results__table-col results__table-col--after">
+              <div class="results__table-percent results__table-percent--after">100%</div>
+              <span>З AI</span>
+            </div>
+          </div>
+          <div class="results__table-body">
+            <div class="results__table-row">
+              <div class="results__table-col results__table-col--label">Створення лендінгу</div>
+              <div class="results__table-col results__table-col--before">2-4 тижні</div>
+              <div class="results__table-col results__table-col--after">2-3 години</div>
+            </div>
+            <div class="results__table-row">
+              <div class="results__table-col results__table-col--label">Створення мобільного додатку</div>
+              <div class="results__table-col results__table-col--before">2-6 місяців</div>
+              <div class="results__table-col results__table-col--after">1-2 тижні</div>
+            </div>
+            <div class="results__table-row">
+              <div class="results__table-col results__table-col--label">Створення CRM-системи</div>
+              <div class="results__table-col results__table-col--before">3+ місяці</div>
+              <div class="results__table-col results__table-col--after">3-5 днів</div>
+            </div>
+            <div class="results__table-row">
+              <div class="results__table-col results__table-col--label">Створення бота</div>
+              <div class="results__table-col results__table-col--before">2-4 тижні</div>
+              <div class="results__table-col results__table-col--after">1-2 години</div>
+            </div>
+            <div class="results__table-row">
+              <div class="results__table-col results__table-col--label">Автоматизація процесів</div>
+              <div class="results__table-col results__table-col--before">1-2 місяці</div>
+              <div class="results__table-col results__table-col--after">1-3 дні</div>
+            </div>
+            <div class="results__table-row">
+              <div class="results__table-col results__table-col--label">Інтеграція з сервісами</div>
+              <div class="results__table-col results__table-col--before">2-3 тижні</div>
+              <div class="results__table-col results__table-col--after">кілька годин</div>
+            </div>
+            <div class="results__table-row results__table-row--total">
+              <div class="results__table-col results__table-col--label">Загалом</div>
+              <div class="results__table-col results__table-col--before">6+ місяців</div>
+              <div class="results__table-col results__table-col--after">2-3 тижні</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROAD MAP (Program) ============ -->
+  <section id="road-map" class="road-map">
+    <div class="container">
+      <div class="road-map__heading">
+        <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">Програма</div>
+        <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.2s">
+          Дорожня карта<br>практикуму
+        </h2>
+      </div>
+
+      <div class="road-map__sphere-wrapper wow animate__fadeIn" data-wow-delay="0.15s">
+        <div class="home__sphere" aria-hidden="true"></div>
+      </div>
+
+      <div class="road-map__wrapper">
+        <!-- Module 1 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 1</div>
+              <h4 class="road-map__item-title">Вступ та основи No-Code</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Що таке No-Code та чому це майбутнє IT</li>
+              <li>Огляд ключових AI-інструментів для створення IT-рішень</li>
+              <li>Як обрати свою нішу та перший проект</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Ти зрозумієш, як працює No-Code та які інструменти потрібні для старту
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 2 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 2</div>
+              <h4 class="road-map__item-title">AI-інструменти для розробки</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>ChatGPT, Claude та інші AI-асистенти для розробки</li>
+              <li>Промпт-інжиніринг для створення IT-продуктів</li>
+              <li>Як використовувати AI для генерації коду та логіки</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Навчишся ефективно працювати з AI-інструментами для створення IT-рішень
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 3 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 3</div>
+              <h4 class="road-map__item-title">Створення веб-додатків та платформ</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>No-Code платформи: Bubble, Webflow, Softr</li>
+              <li>Створення лендінгів та багатосторінкових сайтів</li>
+              <li>Інтеграція з базами даних та API</li>
+              <li>Практика: створюємо веб-додаток наживо</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Створиш свій перший веб-додаток без жодного рядка коду
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 4 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 4</div>
+              <h4 class="road-map__item-title">Мобільні додатки без коду</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Платформи для мобільної розробки: FlutterFlow, Adalo, Glide</li>
+              <li>Проектування інтерфейсу мобільного додатку</li>
+              <li>Публікація в App Store та Google Play</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Зможеш створювати мобільні додатки та публікувати їх у магазинах
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 5 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 5</div>
+              <h4 class="road-map__item-title">Автоматизація та інтеграції</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Zapier, Make та інші інструменти автоматизації</li>
+              <li>Створення чат-ботів та AI-асистентів</li>
+              <li>Інтеграція платіжних систем та CRM</li>
+              <li>Автоматизація бізнес-процесів</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Навчишся автоматизувати рутинні процеси та створювати ботів
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 6 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 6</div>
+              <h4 class="road-map__item-title">Бази даних та бекенд</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Airtable, Supabase та Firebase для No-Code</li>
+              <li>Структура даних та зв'язки між таблицями</li>
+              <li>API та вебхуки без коду</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Зрозумієш як працюють бази даних та зможеш їх використовувати
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 7 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 7</div>
+              <h4 class="road-map__item-title">UX/UI дизайн для No-Code</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Основи UX/UI дизайну</li>
+              <li>AI-інструменти для створення дизайну</li>
+              <li>Прототипування та тестування</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Зможеш створювати привабливі та зручні інтерфейси
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 8 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 8</div>
+              <h4 class="road-map__item-title">Створення SaaS-продуктів</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Що таке SaaS та як його створити без коду</li>
+              <li>Монетизація: підписки, платежі, freemium</li>
+              <li>Масштабування продукту</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Дізнаєшся як створити та монетизувати свій SaaS-продукт
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 9 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 9</div>
+              <h4 class="road-map__item-title">Маркетплейси та e-commerce</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Створення інтернет-магазинів без коду</li>
+              <li>Маркетплейси та платформи для торгівлі</li>
+              <li>Інтеграція оплати та доставки</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Зможеш створювати e-commerce рішення під ключ
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 10 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 10</div>
+              <h4 class="road-map__item-title">Пошук клієнтів та продажі</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Де шукати клієнтів на No-Code послуги</li>
+              <li>Як правильно оцінювати свою роботу</li>
+              <li>Побудова портфоліо та кейсів</li>
+              <li>Фріланс-платформи та B2B продажі</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Отримаєш готову стратегію для пошуку та залучення клієнтів
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 11 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 11</div>
+              <h4 class="road-map__item-title">Заробіток на No-Code</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Моделі заробітку: фріланс, агенція, свій продукт</li>
+              <li>Ціноутворення та пакети послуг</li>
+              <li>Побудова довгострокових відносин з клієнтами</li>
+              <li>Масштабування доходу</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Зрозумієш як вийти на стабільний дохід від $3000+ на місяць
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 12 -->
+        <div class="road-map__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="road-map__item-heading" data-accordion>
+            <div class="road-map__item-heading-left">
+              <div class="tab">Блок 12</div>
+              <h4 class="road-map__item-title">Юридичні аспекти та захист</h4>
+            </div>
+            <div class="road-map__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="road-map__item-content">
+            <ul class="road-map__lesson-list">
+              <li>Юридичні аспекти роботи з клієнтами</li>
+              <li>Договори та оформлення ФОП</li>
+              <li>Захист інтелектуальної власності</li>
+            </ul>
+            <div class="road-map__item-result">
+              <strong>Результат:</strong> Будеш знати як працювати легально та захистити свої проекти
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="road-map__show-button" id="roadMapToggle">
+        Показати всі блоки
+      </button>
+
+      <a href="#register" class="button road-map__cta wow animate__fadeIn" data-wow-delay="0.2s">ХОЧУ НА ПРАКТИКУМ</a>
+    </div>
+  </section>
+
+  <!-- ============ SPEAKERS ============ -->
+  <section id="speakers" class="speakers">
+    <div class="container">
+      <div class="speakers__heading">
+        <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">2 AI-Експерти</div>
+        <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.2s">
+          На тебе чекають<br>2 AI-експерти
+        </h2>
+      </div>
+
+      <div class="speakers__grid">
+        <!-- Speaker 1 -->
+        <article class="speaker-card wow animate__fadeIn" data-wow-delay="0.2s">
+          <div class="speaker-card__glow"></div>
+          <div class="speaker-card__photo">
+            <!-- Replace with: <img src="luka.webp" alt="Лука Ільчук"> -->
+            <div class="photo-placeholder">ЛІ</div>
+            <span class="speaker-card__name-tag">Лука Ільчук</span>
+          </div>
+          <div class="speaker-card__info">
+            <div class="tab">Спікер ефіру</div>
+            <h3 class="speaker-card__name">Лука<br>Ільчук</h3>
+            <ul class="speaker-card__list">
+              <li>Серійний IT-підприємець з 2017 року</li>
+              <li>Розробник цифрових продуктів для великих корпорацій та бізнесів</li>
+              <li>Працює з компаніями світового рівня</li>
+            </ul>
+            <div class="speaker-card__brands">
+              <span class="brand-logo">The Ritz-Carlton</span>
+              <span class="brand-logo">Mercedes-Benz</span>
+              <span class="brand-logo">Domino's</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Speaker 2 -->
+        <article class="speaker-card wow animate__fadeIn" data-wow-delay="0.3s">
+          <div class="speaker-card__glow"></div>
+          <div class="speaker-card__photo">
+            <!-- Replace with: <img src="anastasia.webp" alt="Анастасія Короленко"> -->
+            <div class="photo-placeholder">АК</div>
+            <span class="speaker-card__name-tag">Анастасія Короленко</span>
+          </div>
+          <div class="speaker-card__info">
+            <div class="tab">Спікер ефіру</div>
+            <h3 class="speaker-card__name">Анастасія<br>Короленко</h3>
+            <ul class="speaker-card__list">
+              <li>Креативний директор Crew Group</li>
+              <li>AI-крієйторка</li>
+              <li>Авторка навчань по створенню контенту за допомогою AI</li>
+              <li>Працює з брендами світового рівня</li>
+            </ul>
+            <div class="speaker-card__brands">
+              <span class="brand-logo">EVA</span>
+              <span class="brand-logo">Sister's Aroma</span>
+              <span class="brand-logo">Техно Їжак</span>
+              <span class="brand-logo">Gorilla</span>
+              <span class="brand-logo">Crypto Crew</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT (How it works) ============ -->
+  <section class="about">
+    <div class="container">
+      <div class="about__wrapper">
+        <div class="about__tabs-wrapper">
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">Практика</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.14s">AI-інструменти</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.2s">Без коду</div>
+        </div>
+        <div class="about__content">
+          <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.3s">
+            Що тебе чекає<br>на практикумі
+          </h2>
+          <div class="about__features-wrapper">
+            <div class="about__feature wow animate__fadeIn" data-wow-delay="0.2s">
+              <svg class="about__feature-icon" width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" fill="rgba(124,92,252,0.15)"/><path d="M12 20l5 5 11-11" stroke="#7C5CFC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h5 class="about__feature-title">Живий формат</h5>
+              <p class="about__feature-text">Практичний ефір де ти зможеш задавати питання та отримувати відповіді в реальному часі</p>
+            </div>
+            <div class="about__feature wow animate__fadeIn" data-wow-delay="0.1s">
+              <svg class="about__feature-icon" width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" fill="rgba(124,92,252,0.15)"/><path d="M20 10v20M10 20h20" stroke="#7C5CFC" stroke-width="2.5" stroke-linecap="round"/></svg>
+              <h5 class="about__feature-title">Практичні кейси</h5>
+              <p class="about__feature-text">Наживо побачиш створення IT-рішення за допомогою AI без написання коду</p>
+            </div>
+            <div class="about__feature wow animate__fadeIn" data-wow-delay="0.1s">
+              <svg class="about__feature-icon" width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" fill="rgba(124,92,252,0.15)"/><circle cx="20" cy="20" r="8" stroke="#7C5CFC" stroke-width="2.5"/><path d="M20 15v5l3 3" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/></svg>
+              <h5 class="about__feature-title">2 години практики</h5>
+              <p class="about__feature-text">Концентрований матеріал без води та зайвих лекцій — тільки практика</p>
+            </div>
+            <div class="about__feature wow animate__fadeIn" data-wow-delay="0.2s">
+              <svg class="about__feature-icon" width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" fill="rgba(124,92,252,0.15)"/><path d="M13 27l7-14 7 14" stroke="#7C5CFC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 23h10" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/></svg>
+              <h5 class="about__feature-title">Бонусні матеріали</h5>
+              <p class="about__feature-text">Отримаєш список AI-інструментів та задач для заробітку після ефіру</p>
+            </div>
+          </div>
+          <div class="about__content-list">
+            <div class="about__content-item active wow animate__fadeIn" data-wow-delay="0.1s">
+              <h2 class="about__content-list-title">70%</h2>
+              <div class="about__content-item-text-wrapper">
+                <h4 class="about__content-item-title">Практика</h4>
+                <p class="about__content-item-text">Наживо побачиш створення IT-рішень за допомогою AI-інструментів</p>
+              </div>
+            </div>
+            <div class="about__content-item wow animate__fadeIn" data-wow-delay="0.2s">
+              <h2 class="about__content-list-title">20%</h2>
+              <div class="about__content-item-text-wrapper">
+                <h4 class="about__content-item-title">Стратегія</h4>
+                <p class="about__content-item-text">Отримаєш план дій для старту заробітку на AI без коду</p>
+              </div>
+            </div>
+            <div class="about__content-item wow animate__fadeIn" data-wow-delay="0.3s">
+              <h2 class="about__content-list-title">10%</h2>
+              <div class="about__content-item-text-wrapper">
+                <h4 class="about__content-item-title">Теорія</h4>
+                <p class="about__content-item-text">Лише необхідна база — без води та зайвих лекцій</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TARIFF (Pricing) ============ -->
+  <section id="tariff" class="tariff">
+    <div class="container">
+      <div class="tariff__heading">
+        <div class="tariff__heading-tabs">
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">Готові проєкти</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.14s">QA онлайн сесії</div>
+          <div class="tab wow animate__fadeIn" data-wow-delay="0.18s">Дипломна робота</div>
+        </div>
+        <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.2s">
+          Формати участі
+        </h2>
+        <h5 class="section-subtitle wow animate__fadeIn" data-wow-delay="0.3s">
+          Обери формат, який підходить саме тобі
+        </h5>
+      </div>
+
+      <!-- Desktop Table -->
+      <div class="tariff-table wow animate__fadeIn" data-wow-delay="0.2s">
+        <div class="tariff-table__header">
+          <div class="tariff-table__col tariff-table__col--feature"></div>
+          <div class="tariff-table__col tariff-table__col--basic">
+            <div class="tab">Basic</div>
+            <p class="tariff-table__price"><span class="tariff-table__price-old">$405</span> $245</p>
+            <p class="tariff-table__price-desc">Для самостійних</p>
+          </div>
+          <div class="tariff-table__col tariff-table__col--premium">
+            <div class="tab tab--purple">Premium</div>
+            <p class="tariff-table__price"><span class="tariff-table__price-old">$575</span> $349</p>
+            <p class="tariff-table__price-desc">Повний супровід</p>
+          </div>
+        </div>
+        <div class="tariff-table__body">
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Формат навчання</div>
+            <div class="tariff-table__col tariff-table__col--basic">Онлайн</div>
+            <div class="tariff-table__col tariff-table__col--premium">Онлайн</div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Доступ до матеріалів</div>
+            <div class="tariff-table__col tariff-table__col--basic">6 місяців</div>
+            <div class="tariff-table__col tariff-table__col--premium">12 місяців</div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Кількість уроків</div>
+            <div class="tariff-table__col tariff-table__col--basic">43</div>
+            <div class="tariff-table__col tariff-table__col--premium">43</div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Готові промти та шаблони</div>
+            <div class="tariff-table__col tariff-table__col--basic">20</div>
+            <div class="tariff-table__col tariff-table__col--premium">50</div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">QA сесії з менторами</div>
+            <div class="tariff-table__col tariff-table__col--basic">2</div>
+            <div class="tariff-table__col tariff-table__col--premium">3</div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Чат з ментором</div>
+            <div class="tariff-table__col tariff-table__col--basic">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-8" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="tariff-table__col tariff-table__col--premium">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-8" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Перевірка домашніх завдань</div>
+            <div class="tariff-table__col tariff-table__col--basic">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5l-10 10" stroke="#808080" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="tariff-table__col tariff-table__col--premium">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-8" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Допомога у пошуку клієнтів</div>
+            <div class="tariff-table__col tariff-table__col--basic">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5l-10 10" stroke="#808080" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="tariff-table__col tariff-table__col--premium">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-8" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="tariff-table__row">
+            <div class="tariff-table__col tariff-table__col--feature">Сертифікат</div>
+            <div class="tariff-table__col tariff-table__col--basic">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-8" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="tariff-table__col tariff-table__col--premium">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-8" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="tariff-table__footer">
+          <div class="tariff-table__col tariff-table__col--feature"></div>
+          <div class="tariff-table__col tariff-table__col--basic">
+            <button class="button button--gradient" data-modal-open="tariff" data-tariff="basic">Забронювати</button>
+          </div>
+          <div class="tariff-table__col tariff-table__col--premium">
+            <button class="button" data-modal-open="tariff" data-tariff="premium">Забронювати</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Cards -->
+      <div class="tariff__mobile">
+        <div class="tariff__mobile-card wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="tariff__mobile-header">
+            <div class="tab">Basic</div>
+            <p class="tariff-table__price"><span class="tariff-table__price-old">$405</span> $245</p>
+            <p class="tariff-table__price-desc">Для самостійних</p>
+          </div>
+          <div class="tariff__mobile-content" data-accordion>
+            <div class="tariff__mobile-toggle">
+              Деталі тарифу
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="tariff__mobile-details">
+              <div class="tariff__mobile-row"><span>Формат</span><span>Онлайн</span></div>
+              <div class="tariff__mobile-row"><span>Доступ</span><span>6 місяців</span></div>
+              <div class="tariff__mobile-row"><span>Уроків</span><span>43</span></div>
+              <div class="tariff__mobile-row"><span>Промти</span><span>20</span></div>
+              <div class="tariff__mobile-row"><span>QA сесії</span><span>2</span></div>
+              <div class="tariff__mobile-row"><span>Чат з ментором</span><span>&#10003;</span></div>
+              <div class="tariff__mobile-row"><span>Перевірка ДЗ</span><span>&#10007;</span></div>
+              <div class="tariff__mobile-row"><span>Пошук клієнтів</span><span>&#10007;</span></div>
+              <div class="tariff__mobile-row"><span>Сертифікат</span><span>&#10003;</span></div>
+            </div>
+          </div>
+          <button class="button button--gradient button--full" data-modal-open="tariff" data-tariff="basic">Забронювати</button>
+        </div>
+        <div class="tariff__mobile-card wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="tariff__mobile-header">
+            <div class="tab tab--purple">Premium</div>
+            <p class="tariff-table__price"><span class="tariff-table__price-old">$575</span> $349</p>
+            <p class="tariff-table__price-desc">Повний супровід</p>
+          </div>
+          <div class="tariff__mobile-content" data-accordion>
+            <div class="tariff__mobile-toggle">
+              Деталі тарифу
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="tariff__mobile-details">
+              <div class="tariff__mobile-row"><span>Формат</span><span>Онлайн</span></div>
+              <div class="tariff__mobile-row"><span>Доступ</span><span>12 місяців</span></div>
+              <div class="tariff__mobile-row"><span>Уроків</span><span>43</span></div>
+              <div class="tariff__mobile-row"><span>Промти</span><span>50</span></div>
+              <div class="tariff__mobile-row"><span>QA сесії</span><span>3</span></div>
+              <div class="tariff__mobile-row"><span>Чат з ментором</span><span>&#10003;</span></div>
+              <div class="tariff__mobile-row"><span>Перевірка ДЗ</span><span>&#10003;</span></div>
+              <div class="tariff__mobile-row"><span>Пошук клієнтів</span><span>&#10003;</span></div>
+              <div class="tariff__mobile-row"><span>Сертифікат</span><span>&#10003;</span></div>
+            </div>
+          </div>
+          <button class="button button--full" data-modal-open="tariff" data-tariff="premium">Забронювати</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="faq__heading">
+        <div class="tab wow animate__fadeIn" data-wow-delay="0.1s">FAQ</div>
+        <h2 class="section-title wow animate__fadeIn" data-wow-delay="0.2s">
+          Питання та<br>відповіді
+        </h2>
+      </div>
+      <div class="faq__wrapper">
+        <div class="faq__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="faq__item-heading" data-accordion>
+            <h4 class="faq__item-title">Мені потрібен досвід у програмуванні?</h4>
+            <div class="faq__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="faq__item-content">
+            <p>Ні, абсолютно ніякого досвіду не потрібно. Практикум розрахований на людей з повного нуля. Ми покажемо як створювати IT-рішення за допомогою AI без написання жодного рядка коду.</p>
+          </div>
+        </div>
+        <div class="faq__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="faq__item-heading" data-accordion>
+            <h4 class="faq__item-title">Скільки часу мені потрібно буде витрачати?</h4>
+            <div class="faq__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="faq__item-content">
+            <p>Живий практикум триває 2 години. Це концентрований матеріал без води — тільки практика та реальні інструменти, які ти зможеш застосувати одразу після ефіру.</p>
+          </div>
+        </div>
+        <div class="faq__item wow animate__fadeIn" data-wow-delay="0.1s">
+          <div class="faq__item-heading" data-accordion>
+            <h4 class="faq__item-title">Чи буде запис ефіру?</h4>
+            <div class="faq__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="faq__item-content">
+            <p>Ні, запис не передбачений. Це живий формат, де ти зможеш задавати питання та отримувати відповіді в реальному часі. Рекомендуємо бути присутнім онлайн.</p>
+          </div>
+        </div>
+        <div class="faq__item wow animate__fadeIn" data-wow-delay="0.15s">
+          <div class="faq__item-heading" data-accordion>
+            <h4 class="faq__item-title">Скільки реально можна заробляти на No-Code?</h4>
+            <div class="faq__item-toggle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="faq__item-content">
+            <p>Заробіток залежить від твоєї активності та ніші. Наші учні виходять на дохід від $3000 на місяць протягом 2-3 місяців активної роботи. На практикумі ми покажемо реальні кейси та стратегії.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REGISTER ============ -->
+  <section id="register" class="register">
+    <div class="container">
+      <div class="register__wrapper">
+        <h2 class="register__title section-title wow animate__fadeIn" data-wow-delay="0.1s">Забронювати участь</h2>
+        <form id="registerForm" class="register__form" novalidate>
+          <div class="register__form-wrapper">
+            <input id="phone" class="input" type="tel" name="phone" placeholder="+380 __ ___ __ __" autocomplete="tel" required>
+            <span class="form-error" id="phoneError">Введіть коректний номер телефону</span>
+          </div>
+          <label class="checkbox-label">
+            <input id="terms" type="checkbox" checked name="terms" required>
+            <span>
+              Я погоджуюсь з умовами
+              <a href="#" target="_blank">Договору Оферти</a>,
+              <a href="#" target="_blank">Політики Конфіденційності</a>
+            </span>
+          </label>
+          <button type="submit" class="button button--full">ЗАБРОНЮВАТИ</button>
+        </form>
+        <div id="formSuccess" class="register__success" hidden>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#00FF00" stroke-width="3"/><path d="M15 24l6 6 12-12" stroke="#00FF00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Реєстрація успішна!</h3>
+          <p>Чекаємо на тебе 16 лютого о 19:00 по Києву</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wrapper">
+        <svg class="footer__logo" width="120" height="30" viewBox="0 0 120 30" fill="none">
+          <path d="M4 24 L10 6 L16 18 L22 6" stroke="url(#footerLogoGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <circle cx="4" cy="24" r="3" fill="#4ADE80"/>
+          <circle cx="10" cy="6" r="3" fill="#F87171"/>
+          <circle cx="16" cy="18" r="2" fill="#7C5CFC"/>
+          <circle cx="22" cy="6" r="3" fill="#7C5CFC"/>
+          <text x="30" y="20" fill="#808080" font-family="'PT Mono', monospace" font-size="14">NEURALOGY</text>
+          <defs>
+            <linearGradient id="footerLogoGrad" x1="4" y1="24" x2="22" y2="6">
+              <stop offset="0%" stop-color="#4ADE80"/>
+              <stop offset="100%" stop-color="#7C5CFC"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="footer__contact-wrapper">
+          <h4 class="footer__contact-title">Документи</h4>
+          <div class="footer__links">
+            <a href="#" target="_blank" class="footer__link">Договір оферти</a>
+            <a href="#" target="_blank" class="footer__link">Політика конфіденційності</a>
+          </div>
+        </div>
+        <div class="tab tab--transparent">
+          Старт ефіру: 16 лютого
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <p class="footer__copyright-text">NEURALOGY</p>
+        <p class="footer__copyright-year">2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL OVERLAY ============ -->
+  <div class="overlay" data-modal="tariff">
+    <div class="modal">
+      <button class="modal__close" data-modal-close>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6l-12 12" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <h3 class="modal__title">Забронювати участь</h3>
+      <form id="modalForm" class="modal__form" novalidate>
+        <input type="hidden" name="tariff" id="modalTariff" value="">
+        <div class="register__form-wrapper">
+          <input class="input" type="text" name="name" placeholder="Ім'я" autocomplete="given-name" required>
+        </div>
+        <div class="register__form-wrapper">
+          <input class="input modal__phone" type="tel" name="phone" placeholder="+380 __ ___ __ __" autocomplete="tel" required>
+          <span class="form-error" id="modalPhoneError">Введіть коректний номер телефону</span>
+        </div>
+        <label class="checkbox-label">
+          <input type="checkbox" checked name="terms" required>
+          <span>
+            Я погоджуюсь з умовами
+            <a href="#" target="_blank">Договору Оферти</a>,
+            <a href="#" target="_blank">Політики Конфіденційності</a>
+          </span>
+        </label>
+        <button type="submit" class="button button--full">ЗАБРОНЮВАТИ</button>
+      </form>
+      <div class="modal__success" hidden>
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#00FF00" stroke-width="3"/><path d="M15 24l6 6 12-12" stroke="#00FF00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Бронювання успішне!</h3>
+        <p>Ми зв'яжемося з тобою найближчим часом</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- WayForPay SDK (uncomment when needed) -->
+  <!-- <script src="https://secure.wayforpay.com/server/pay-widget.js"></script> -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <script>
+    new WOW({ animateClass: 'animate__animated' }).init();
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>
